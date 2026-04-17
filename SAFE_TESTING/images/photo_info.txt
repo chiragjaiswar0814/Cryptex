@@ -1,0 +1,5 @@
+Sample image metadata placeholder.
+File: landscape.jpg
+Size: 2.4 MB
+Resolution: 3840x2160
+Taken: 2026-03-15 14:32:00
